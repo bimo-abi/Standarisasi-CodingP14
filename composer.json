@@ -1,0 +1,23 @@
+{
+    "name": "mahasiswa/standarisasi-codingp14",
+    "description": "Pertemuan 14: Review proyek kode",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^3.8",
+        "phpstan/phpstan": "^1.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "scripts": {
+        "style": "phpcs --standard=PSR12 src",
+        "fix": "phpcbf --standard=PSR12 src",
+        "analyse": "phpstan analyse src --level=5 --no-progress"
+    }
+}
